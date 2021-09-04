@@ -20,7 +20,7 @@ Later additions will include simulation tools for generating simulated data for 
 
 5. A. Reinhardt, P. F. McManamon, D. Miller, C. P. Bradley, and A. Lee, "Dark non-uniformity correction and characterization of a 3D flash lidar camera," in _Laser Radar Technology and Applications XXIII_, M. D. Turner and G. W. Kamerman, eds. (SPIE, 2018), **1063608**(May), p. 7.
 
-6.A. Hecht et al., “Thermal drift compensation in dark-frame non-uniformity correction for an InGaAs PIN 3D flash lidar camera,” in Laser Radar Technology and Applications XXVI, M. D. Turner and G. W. Kamerman, eds. (SPIE, 2021), **117440B**(April), p. 10.
+6. A. Hecht et al., “Thermal drift compensation in dark-frame non-uniformity correction for an InGaAs PIN 3D flash lidar camera,” in Laser Radar Technology and Applications XXVI, M. D. Turner and G. W. Kamerman, eds. (SPIE, 2021), **117440B**(April), p. 10.
 
 7. C. Bradley, S. Mukherjee, A. Reinhardt, P. F. McManamon, A. Lee, and V. Dhulla, "3D imaging with 128x128 eye safe InGaAs p-i-n lidar camera," in _Laser Radar Technology and Applications XXIV_, M. D. Turner and G. W. Kamerman, eds. (SPIE, 2019), **1100510**(May), p. 36.
 
